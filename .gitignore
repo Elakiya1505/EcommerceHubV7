@@ -1,0 +1,14 @@
+# Maven build files
+target/
+
+# Generated test reports
+reports/
+test-output/
+
+# Generated screenshots and logs
+screenshots/
+logs/
+*.log
+
+# macOS files
+.DS_Store
