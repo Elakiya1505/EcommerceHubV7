@@ -1,6 +1,13 @@
 # Exclude generated test reports from language statistics
-reports/** linguist-generated=true
-test-output/** linguist-generated=true
-target/** linguist-generated=true
-logs/** linguist-generated=true
-*.html linguist-generated=true
+**/reports/** linguist-generated=true
+**/test-output/** linguist-generated=true
+**/target/** linguist-generated=true
+**/logs/** linguist-generated=true
+**/screenshots/** linguist-generated=true
+
+# Exclude HTML report files from language detection
+*.html linguist-generated=true linguist-detectable=false
+*.htm linguist-generated=true linguist-detectable=false
+
+# Explicitly recognize Java source files
+*.java linguist-detectable=true linguist-language=Java
