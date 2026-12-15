@@ -1,0 +1,6 @@
+# Exclude generated test reports from language statistics
+reports/** linguist-generated=true
+test-output/** linguist-generated=true
+target/** linguist-generated=true
+logs/** linguist-generated=true
+*.html linguist-generated=true
